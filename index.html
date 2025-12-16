@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARCHITECTURE SPACE</title>
+    <link rel="stylesheet" href="C:\Users\Juljik\Desktop\arh2\style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">ARCHITECTURE SPACE</div>
+            <ul class="nav-links">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#portfolio">Портфолио</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Раздел "О нас" с видео на фоне -->
+        <section id="about" class="video-section">
+            <div class="video-container">
+                <video autoplay loop playsinline class="background-video" id="backgroundVideo">
+                    <source src="C:\Users\Juljik\Desktop\arh2\montiruyu.mp4" type="video/mp4">
+                    Ваш браузер не поддерживает видео.
+                </video>
+                <div class="video-overlay"></div>
+                
+                <!-- Кнопка управления звуком -->
+                <div class="sound-control" id="soundControl">
+                    <i class="fas fa-volume-mute" id="soundIcon"></i>
+                    <span id="soundText">Вкл. звук</span>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <h1>ARCHITECTURE SPACE</h1>
+                        <h2>O HAC</h2>
+                        <div class="about-items">
+                            <div class="about-item">
+                                <h3>VCAVTM</h3>
+                                <p>Архитектура и дизайн</p>
+                            </div>
+                            <div class="about-item">
+                                <h3>Инженерные системы</h3>
+                                <p>Проектируется инженерным системой любой деятельности. Предназначенный для использования всех частей, в целом является реальной и использованием всех частей, в целом является ТОС или заявление о выдаче электронной подписи или на этапе торжественных данных. Следующая разработка для организации инженера является не только для крупнейших инженерных систем, но и для использования различных данных.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <!-- Здесь будет ваше изображение -->
+                        <img src="C:\Users\Juljik\Desktop\arh2\pict\Frame 5.png" alt="О компании" width="540" height="1222">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Раздел "Услуги" -->
+        <section id="services" class="services-section">
+            <h2 class="section-title">Услуги</h2>
+            <div class="services-container">
+                <div class="service-card image-card">
+                    <!-- Здесь будет ваше изображение для первой карточки -->
+                    <img src="C:\Users\Juljik\Desktop\arh2\pict\услуги.png" alt="Услуга 1" width="616" height="353">
+                </div>
+                <div class="service-card text-card">
+                    <div class="service-text">
+                        <h3>Архитектурное проектирование</h3>
+                        <p>Полный комплекс услуг по архитектурному проектированию жилых, коммерческих и общественных зданий. От концепции до реализации.</p>
+                        <ul>
+                            <li>Разработка архитектурной концепции</li>
+                            <li>Эскизное проектирование</li>
+                            <li>Рабочая документация</li>
+                            <li>Авторский надзор</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Раздел "Портфолио" -->
+        <section id="portfolio" class="portfolio-section">
+            <h2 class="portfolio-title">ARCHITECTURE SPACE</h2>
+            <div class="portfolio-container">
+                <div class="portfolio-filters">
+                    <div class="filter-column">
+                        <div class="filter-header active">Год</div>
+                        <div class="filter-options">
+                            <div class="filter-option active">2023</div>
+                            <div class="filter-option">2024</div>
+                            <div class="filter-option">2025</div>
+                            <div class="filter-option">2026</div>
+                            <div class="filter-option">2027</div>
+                        </div>
+                    </div>
+                    <div class="filter-column">
+                        <div class="filter-header">Тип</div>
+                    </div>
+                    <div class="filter-column">
+                        <div class="filter-header">Размер</div>
+                    </div>
+                    <div class="filter-column">
+                        <div class="filter-header">Материал</div>
+                    </div>
+                    <div class="filter-column">
+                        <div class="filter-header">Статус</div>
+                    </div>
+                </div>
+                <div class="portfolio-images">
+                    <!-- Здесь будут ваши изображения портфолио -->
+                    <div class="portfolio-image">
+                        <img src="C:\Users\Juljik\Desktop\arh2\pict\пр2.png" alt="Проект 1" width="464" height="465">
+                    </div>
+                    <div class="portfolio-image">
+                        <img src="C:\Users\Juljik\Desktop\arh2\pict\пр1.png" alt="Проект 2" width="464" height="465">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>© 2025 ARCHITECTURE SPACE. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="C:\Users\Juljik\Desktop\arh2\script.js"></script>
+</body>
+</html>
